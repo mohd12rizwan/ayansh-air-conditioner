@@ -62,7 +62,7 @@ HOME_PAGE = """<!DOCTYPE html>
 	h1{font-size:clamp(34px,6vw,58px);margin:25px 0 12px}.hero h2{font-size:clamp(20px,3vw,28px);font-weight:500;margin:0 auto 12px;max-width:760px}.hero p{font-size:18px;margin:12px 0 28px}
 	.btn{display:inline-block;margin:5px;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:bold}.call-btn{background:#fff;color:#0878ce}.whatsapp-btn{background:#20bd69;color:#fff}
 	section{max-width:1100px;margin:auto;padding:55px 20px}section h2{text-align:center;font-size:32px;margin:0 0 28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px}.card{padding:24px;text-align:center;background:#fff;border-radius:12px;box-shadow:0 5px 20px #16324f0d}.card h3{margin:0;color:#0878ce;font-size:30px}.card p{margin:8px 0 0}
-	.services{background:#fff}.service{font-weight:700;color:#18324b}.booking{max-width:720px}.booking form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.booking input,.booking select,.booking textarea{width:100%;padding:13px;border:1px solid #d5e0eb;border-radius:7px;font:inherit}.booking textarea{grid-column:1/-1;min-height:100px;resize:vertical}.booking button{grid-column:1/-1;padding:14px;border:0;border-radius:7px;background:#0878ce;color:white;font-size:16px;font-weight:bold;cursor:pointer}.success{padding:13px;background:#e5f8ec;color:#176b35;border-radius:8px;text-align:center;margin-bottom:20px}
+	.services{background:#fff}.service{font-weight:700;color:#18324b}.service-area{text-align:center}.service-area p{max-width:900px;margin:0 auto 18px}.service-area h3{color:#0878ce;margin:28px 0 14px}.service-benefits{max-width:700px;margin:0 auto 28px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.service-benefits li{padding:12px;background:#f4f8fc;border-radius:8px}.booking{max-width:720px}.booking form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.booking input,.booking select,.booking textarea{width:100%;padding:13px;border:1px solid #d5e0eb;border-radius:7px;font:inherit}.booking textarea{grid-column:1/-1;min-height:100px;resize:vertical}.booking button{grid-column:1/-1;padding:14px;border:0;border-radius:7px;background:#0878ce;color:white;font-size:16px;font-weight:bold;cursor:pointer}.success{padding:13px;background:#e5f8ec;color:#176b35;border-radius:8px;text-align:center;margin-bottom:20px}
 	footer{text-align:center;padding:25px;background:#102e4c;color:white}footer a{color:white}
 	@media(max-width:600px){nav{padding:0 4%;font-size:14px}.logo{font-size:16px}.booking form{grid-template-columns:1fr}.booking textarea,.booking button{grid-column:auto}}
   </style>
@@ -94,6 +94,21 @@ HOME_PAGE = """<!DOCTYPE html>
 	  <div class="card service">🧺 Washing Machine Repair</div>
 	  <div class="card service">🚿 Geyser Repair</div>
 	</div>
+  </section>
+  <section class="service-area">
+	<h2>AC Repair Service in Greater Noida</h2>
+	<p>Ayansh Air Conditioner provides professional AC repair, AC installation, AC gas refilling, AC maintenance, and AC servicing in Greater Noida. We offer same-day doorstep service for Split AC and Window AC.</p>
+	<p>Our experienced technicians can solve AC cooling issues, water leakage, noise problems, gas charging requirements, and complete AC maintenance services.</p>
+	<h3>Why Choose Us?</h3>
+	<ul class="service-benefits">
+	  <li>✅ Same-Day Service</li>
+	  <li>✅ 24×7 Customer Support</li>
+	  <li>✅ Experienced Technicians</li>
+	  <li>✅ Affordable Pricing</li>
+	  <li>✅ Genuine Spare Parts</li>
+	</ul>
+	<h3>Areas We Serve</h3>
+	<p>Alpha 1, Alpha 2, Beta 1, Beta 2, Gamma 1, Gamma 2, Delta 1, Delta 2, Pari Chowk, Knowledge Park, Noida Extension and nearby areas.</p>
   </section>
   <section class="booking">
 	<h2>Book a Repair Service</h2>
